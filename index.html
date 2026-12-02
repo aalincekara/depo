@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080d1c">
+<title>ALLINME — Oyna · Paylaş · Eğlen</title>
+<style>
+:root{--bg:#080d1c;--panel:#111a30;--line:#263655;--text:#f4f6ff;--muted:#9ba8c5;--purple:#9b35ff;--blue:#19baff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% 0%,#17104a 0,transparent 34%),var(--bg);color:var(--text);font-family:Segoe UI,Arial,sans-serif}
+header{height:72px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 max(5%,calc((100% - 1150px)/2));position:sticky;top:0;background:#080d1cef;z-index:5}
+.logo{font-size:28px;font-weight:950;letter-spacing:-1.5px;font-style:italic}.logo span{color:var(--purple)}nav{display:flex;gap:22px}nav a{color:#dce4fa;text-decoration:none;font-weight:650;font-size:14px}
+.wrap{max-width:1150px;margin:auto;padding:0 22px}.hero{min-height:330px;display:flex;align-items:center;justify-content:space-between;gap:25px;padding:50px 0;background:radial-gradient(ellipse at 80% 50%,#1d2370 0,transparent 42%)}
+.hero h1{font-size:clamp(48px,7vw,82px);line-height:.95;margin:14px 0;letter-spacing:-4px}.hero h1 span{color:#a53cff}.hero p{font-size:18px;color:#c4cce0;max-width:560px;line-height:1.5}.hero-art{font-size:clamp(100px,18vw,200px);filter:drop-shadow(0 0 35px #7c32ff88);transform:rotate(-12deg)}
+.btn{border:0;border-radius:11px;padding:12px 18px;font-weight:800;cursor:pointer;color:white;background:linear-gradient(110deg,#7027ff,#b12cff)}.btn.secondary{background:#182440;border:1px solid #354568}
+.tag{display:inline-block;color:#d7b5ff;background:#52218a55;border:1px solid #8144c5;border-radius:20px;padding:4px 9px;font-size:11px;font-weight:800}
+.features,.games{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0 38px}.feature,.game-card,.panel{background:linear-gradient(145deg,#121d35,#0e172b);border:1px solid var(--line);border-radius:15px;padding:18px}.feature span{display:block;color:var(--muted);font-size:14px;margin-top:6px}
+.section-title{display:flex;align-items:center;justify-content:space-between;margin:34px 0 15px}.section-title h2{margin:0;font-size:25px}.game-card{padding:0;overflow:hidden}.game-art{height:135px;display:grid;place-items:center;font-size:70px;background:radial-gradient(circle,#4433a0,#15213c 68%)}.game-card:nth-child(2) .game-art{background:radial-gradient(circle,#174d75,#14213a 70%)}.game-card:nth-child(3) .game-art{background:radial-gradient(circle,#60306d,#18203c 70%)}.game-info{padding:15px}.game-info p,.small{color:var(--muted);font-size:13px;line-height:1.5}
+#play{scroll-margin-top:85px}.play-layout{display:grid;grid-template-columns:1fr 1fr;gap:16px}.field{width:100%;background:#080f20;color:white;border:1px solid #344463;border-radius:9px;padding:12px;margin:7px 0 12px;font-size:15px}.status{color:#c4cce0;font-size:14px;min-height:40px;line-height:1.5}.board{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:315px;margin:18px auto}.cell{aspect-ratio:1;border:1px solid #34466c;border-radius:12px;background:#0a1327;color:white;font-size:55px;font-weight:900;cursor:pointer}.cell.x{color:#24c4ff}.cell.o{color:#c05bff}.notice{background:#282047;border:1px solid #7142a8;border-radius:11px;padding:12px;color:#e4d6ff;font-size:13px;line-height:1.5;margin:15px 0}
+footer{border-top:1px solid var(--line);margin-top:50px;padding:25px 0;color:var(--muted);font-size:13px}
+@media(max-width:700px){header{padding:0 16px}nav{gap:12px}nav a:last-child{display:none}.hero-art{display:none}.features,.games,.play-layout{grid-template-columns:1fr}.hero{min-height:270px}.game-art{height:105px}}
+</style></head>
+<body>
+<header><div class="logo">ALL<span>INME</span></div><nav><a href="#home">Ana Sayfa</a><a href="#games">Oyunlar</a><a href="#play">Arkadaşlarınla Oyna</a></nav></header>
+<main class="wrap">
+<section class="hero" id="home"><div><span class="tag">OYUN PLATFORMU • BETA</span><h1>ALL<span>INME</span></h1><p>Oyunların en eğlenceli hali burada! Arkadaşlarınla kapış, skorunu yükselt ve eğlenceye katıl.</p><a href="#games"><button class="btn">Oyunları Keşfet →</button></a></div><div class="hero-art">🎮</div></section>
+<section class="features"><div class="feature"><b>⚡ Ücretsiz Oyunlar</b><span>Tarayıcından hemen oyna.</span></div><div class="feature"><b>👥 Arkadaşlarınla Oyna</b><span>Oda koduyla arkadaşına katıl.</span></div><div class="feature"><b>🏆 Rekabet Et</b><span>Yeni oyunlar ve skorlar yolda.</span></div></section>
+<section id="games"><div class="section-title"><h2>🎮 Oyun Kütüphanesi</h2><span class="small">İlk sürüm</span></div><div class="games">
+<article class="game-card"><div class="game-art">⭕❌</div><div class="game-info"><span class="tag">2 OYUNCU</span><h3>XOXO Arena</h3><p>Oda oluştur, arkadaşını davet et ve karşılaş.</p><a href="#play"><button class="btn">Hemen Oyna</button></a></div></article>
+<article class="game-card"><div class="game-art">🧩</div><div class="game-info"><span class="tag">YAKINDA</span><h3>Bulmaca Dünyası</h3><p>Zekânı ve hızını test etmeye hazırlan.</p><button class="btn secondary" disabled>Yakında</button></div></article>
+<article class="game-card"><div class="game-art">🚀</div><div class="game-info"><span class="tag">YAKINDA</span><h3>Uzay Savaşı</h3><p>Uzayın derinliklerinde macera seni bekliyor.</p><button class="btn secondary" disabled>Yakında</button></div></article>
+</div></section>
+<section id="play"><div class="section-title"><h2>⭕ XOXO Arena</h2><span class="tag">ÇOK OYUNCULU MOD HAZIRLIK</span></div>
+<div class="notice"><b>Bilgi:</b> Bu pakette XOXO'nun tek cihazda çalışan deneme modu hazır. İki farklı cihazdan internet üzerinden birlikte oynamak için sonraki aşamada Supabase gerçek zamanlı bağlantısını kuracağız. Oda kodu şu an demo amaçlıdır.</div>
+<div class="play-layout"><div class="panel"><h3>1. Oda Bilgisi</h3><label class="small">Oyuncu adın</label><input id="playerName" class="field" maxlength="18" placeholder="Örn. Ali"><button class="btn" id="createBtn">Yeni Oda Oluştur</button><hr style="border-color:#263655;margin:20px 0"><label class="small">Arkadaşının oda kodu</label><input id="roomCode" class="field" maxlength="6" placeholder="6 haneli kod"><button class="btn secondary" id="joinBtn">Odaya Katıl</button></div>
+<div class="panel"><h3>2. XOXO Maç Alanı</h3><div class="status" id="status">Önce oda oluştur. Aynı cihazda X ve O sırasıyla oynayarak deneyebilirsin.</div><div class="board" id="board"></div><div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap"><button class="btn secondary" id="resetBtn">Yeniden Başlat</button><button class="btn secondary" id="copyBtn">Oda Kodunu Kopyala</button></div><p class="small" id="roomLabel" style="text-align:center">Oda: —</p></div></div></section>
+</main><footer><div class="wrap" style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap"><b class="logo">ALL<span>INME</span></b><span>Oyna · Paylaş · Eğlen</span><span>© 2026 ALLINME</span></div></footer>
+<script>
+const $=id=>document.getElementById(id);let board=Array(9).fill(""),turn="X",room="",over=false;
+function winner(){for(const [a,b,c] of [[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]])if(board[a]&&board[a]===board[b]&&board[b]===board[c])return board[a];return ""}
+function render(){const root=$("board");root.innerHTML="";board.forEach((v,i)=>{let el=document.createElement("button");el.className="cell "+v.toLowerCase();el.textContent=v;el.disabled=!!v||over;el.onclick=()=>play(i);root.appendChild(el)});let w=winner();$("status").textContent=w?`🎉 ${w} kazandı!`:over?"Berabere!":`Sıra: ${turn}`;}
+function play(i){if(board[i]||over)return;board[i]=turn;turn=turn==="X"?"O":"X";if(winner()||board.every(Boolean))over=true;render()}
+function reset(){board=Array(9).fill("");turn="X";over=false;render()}
+$("createBtn").onclick=()=>{room=Math.random().toString(36).slice(2,8).toUpperCase();$("roomCode").value=room;$("roomLabel").textContent="Oda: "+room;$("status").textContent="Demo oda kodun oluşturuldu. Gerçek çevrimiçi eşleşme backend bağlantısından sonra açılacak." ;reset()};
+$("joinBtn").onclick=()=>{let c=$("roomCode").value.trim().toUpperCase();if(c.length!==6){$("status").textContent="6 karakterli oda kodu gir.";return}room=c;$("roomLabel").textContent="Oda: "+room;$("status").textContent="Kod alındı. Çevrimiçi bağlantı henüz etkin değil."};
+$("resetBtn").onclick=reset;$("copyBtn").onclick=async()=>{if(!room){$("status").textContent="Önce oda oluştur.";return}try{await navigator.clipboard.writeText(room);$("status").textContent="Oda kodu kopyalandı: "+room}catch(e){$("status").textContent="Oda kodun: "+room}};render();
+</script></body></html>
